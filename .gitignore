@@ -1,0 +1,18 @@
+# Dataset (arquivo grande, não deve ir pro repositório)
+dados/*.csv
+
+# Gráficos gerados (não precisam ir pro repositório, são recriados ao rodar o projeto)
+saidas/*.png
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais (caso crie um)
+venv/
+env/
+.venv/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
